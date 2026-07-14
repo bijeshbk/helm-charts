@@ -1,2 +1,14 @@
 apiVersion: v1
-entries: {}
+entries:
+  webapp:
+  - apiVersion: v2
+    appVersion: "1.27"
+    created: "2026-07-14T08:17:01.088504626Z"
+    description: A simple templated nginx web app chart
+    digest: c09377a3068860b089e8852967ab5915b76e311026ecd8fad97deedd50c32f99
+    name: webapp
+    type: application
+    urls:
+    - https://github.com/bijeshbk/helm-charts/releases/download/webapp-0.1.2/webapp-0.1.2.tgz
+    version: 0.1.2
+generated: "2026-07-14T08:17:01.088511188Z"
