@@ -1,0 +1,10 @@
+replicaCount: 4
+
+image:
+  repository: nginx
+  tag: "1.27-alpine"
+
+service:
+  type: LoadBalancer
+
+Environment: production
